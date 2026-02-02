@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Yay 💕</title>
+</head>
+<body style="text-align:center; margin-top:100px;">
+  <h1>YAYYYY 💖🥰</h1>
+  <h2>You made my day ❤️</h2>
+</body>
+</html>
